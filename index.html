@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PopNDodge - Official Page &amp; Privacy Policy</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #121212;
+            color: #e0e0e0;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .container {
+            background-color: #1e1e1e;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+            border: 1px solid #333;
+        }
+        .lang-switch {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .lang-btn {
+            background-color: #2c2c2c;
+            color: #00e5ff;
+            border: 1px solid #00e5ff;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+        .lang-btn:hover, .lang-btn.active {
+            background-color: #00e5ff;
+            color: #121212;
+        }
+        h1, h2 {
+            color: #00e5ff;
+        }
+        a {
+            color: #76ff03;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .lang-content {
+            display: none;
+        }
+        .lang-content.active {
+            display: block;
+        }
+        footer {
+            margin-top: 30px;
+            font-size: 0.85em;
+            color: #888;
+            border-top: 1px solid #333;
+            padding-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Dil Değiştirme Butonları -->
+        <div class="lang-switch">
+            <button class="lang-btn active" onclick="switchLang('tr')">🇹🇷 Türkçe</button>
+            <button class="lang-btn" onclick="switchLang('en')">🇬🇧 English</button>
+        </div>
+
+        <!-- TÜRKÇE İÇERİK -->
+        <div id="lang-tr" class="lang-content active">
+            <h1>PopNDodge - Gizlilik Politikası</h1>
+            <p><strong>Yürürlük Tarihi:</strong> Kasım 2026</p>
+            <p>PopNDodge ("Oyun") olarak kullanıcılarımızın gizliliğine büyük önem veriyoruz. Bu Gizlilik Politikası, oyunumuzu Android (Google Play) ve iOS (Apple App Store) platformlarında kullanırken verilerinizin nasıl işlendiğini açıklar.</p>
+
+            <h2>1. Kişisel Verilerin Toplanması</h2>
+            <p>PopNDodge, doğrudan isim, e-posta adresi, telefon numarası veya hassas konum gibi kişisel tanımlanabilir bilgileri (PII) <strong>toplamaz ve saklamaz</strong>.</p>
+
+            <h2>2. Yerel Veri Depolama ve Veri Silme (Data Deletion)</h2>
+            <p>Oyun, ilerleme durumunuzu sağlamak için cihazınızın yerel depolama alanını (Shared Preferences / NSUserDefaults) kullanır. Bu alanda saklanan veriler şunlardır:</p>
+            <ul>
+                <li>Ulaşılan en yüksek seviye ve kayıt noktaları (Checkpoint)</li>
+                <li>Oyun içi skorlar, başarımlar ve ayarlar (Ses, Dil, Kontrol Stili vb.)</li>
+                <li>Açılan karakterler, yükseltmeler ve reklamla kazanılan ödül zaman damgaları (Timestamp)</li>
+            </ul>
+            <p><strong>Verilerinizi Silme:</strong> Oyun içindeki <strong>Ayarlar &gt; Profili ve Verileri Sil</strong> butonunu kullanarak hem cihazınızdaki tüm yerel ilerlemenizi hem de Küresel Liderlik Tablosundaki (Firebase) anonim skor kaydınızı anında ve kalıcı olarak silebilirsiniz. Ayrıca uygulamayı cihazınızdan kaldırdığınızda tüm yerel verileriniz kalıcı olarak silinir.</p>
+
+            <h2>3. Çocukların Gizliliği (Children's Privacy)</h2>
+            <p>PopNDodge, 13 yaşın altındaki çocuklardan bilerek kişisel bilgi toplamaz. Eğer bir ebeveyn veya vasi olarak çocuğunuzun bize herhangi bir şekilde kişisel veri sağladığını düşünüyorsanız, lütfen bizimle iletişime geçin; bu bilgileri kayıtlarımızdan derhal sileceğiz.</p>
+
+            <h2>4. Üçüncü Taraf Hizmetler ve Reklam Ağları (Google AdMob, Unity LevelPlay &amp; Unity Ads)</h2>
+            <p>Oyunumuzda ödüllü reklamlar (Örn: Can kazanma, altın kazanma veya geçici karakter açma) sunabilmek için üçüncü taraf reklam arabuluculuk ve reklam sağlayıcıları olarak <strong>Google AdMob (Google Mobile Ads SDK)</strong>, <strong>Unity LevelPlay (ironSource)</strong> ve <strong>Unity Ads</strong> SDK'ları kullanılmaktadır. Bu sağlayıcılar reklam gösterimi, kişiselleştirilmiş veya kişiselleştirilmemiş reklam sunumu, sahtekarlığı önleme ve performans analitiği amacıyla çerezleri ve cihaz tanımlayıcılarını kullanarak şu verileri toplayabilir ve işleyebilir:</p>
+            <ul>
+                <li>Cihaz reklam kimliği (Google Advertising ID - GAID ve Apple IDFA / ATT iznine tabi olarak)</li>
+                <li>IP adresi, yaklaşık konum (ülke/şehir) ve donanım/işletim sistemi özellikleri</li>
+                <li>Reklam etkileşimleri (görüntüleme, tıklama veya ödüllü videoyu tamamlama verileri) ve tanılama bilgileri</li>
+            </ul>
+            <p>Kullanıcılar, cihaz ayarlarından (Android: <em>Ayarlar &gt; Google &gt; Reklamlar</em>; iOS: <em>Ayarlar &gt; Gizlilik ve Güvenlik &gt; Takip</em>) reklam kişiselleştirmesini istedikleri zaman devre dışı bırakabilir veya reklam kimliklerini sıfırlayabilirler.</p>
+            <p>İlgili reklam ağlarının gizlilik politikalarını ve Google'ın hizmetlerini kullanan uygulamalardan alınan bilgileri nasıl kullandığını incelemek için:</p>
+            <ul>
+                <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google &amp; Google AdMob Gizlilik Politikası</a></li>
+                <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google, Hizmetlerimizi Kullanan Sitelerden veya Uygulamalardan Alınan Bilgileri Nasıl Kullanır?</a></li>
+                <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Technologies &amp; LevelPlay (ironSource) Gizlilik Politikası</a></li>
+            </ul>
+
+            <h2>5. Çok Oyunculu Mod ve Analitik Altyapısı (Firebase)</h2>
+            <p>Oyunumuzda 2 oyunculu gerçek zamanlı yarış modunu (VS Mode), Küresel Liderlik Tablosunu sunmak ve oyun kararlılığını ölçmek amacıyla Google altyapısına ait <strong>Firebase Realtime Database</strong> ve <strong>Google Analytics for Firebase</strong> kullanılmaktadır. Bu hizmetler kapsamında işlenen teknik veriler:</p>
+            <ul>
+                <li><strong>VS Mode Eşleşme ve Liderlik Tablosu Verileri:</strong> İki oyuncuyu eşleştirmek, round skorlarını aktarmak ve liderlik tablosu sıralamasını göstermek için anonim oyuncu kimliği (UUID), oyuncu takma adı ve skor verileri işlenir.</li>
+                <li><strong>Performans ve Hata Analitiği:</strong> Olası çökmeleri tespit etmek ve oyun performansını artırmak amacıyla anonim etkileşim ve cihaz analiz verileri işlenir.</li>
+            </ul>
+            <p>Firebase gizlilik politikası hakkında daha fazla bilgi için: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Gizlilik ve Güvenlik</a></p>
+
+            <h2>6. İletişim</h2>
+            <p>Gizlilik politikamız hakkında sorularınız veya veri silme talepleriniz varsa bizimle iletişime geçebilirsiniz:</p>
+            <p>E-posta: <a href="mailto:popndodge@gmail.com">popndodge@gmail.com</a></p>
+        </div>
+
+        <!-- İNGİLİZCE İÇERİK -->
+        <div id="lang-en" class="lang-content">
+            <h1>PopNDodge - Privacy Policy</h1>
+            <p><strong>Effective Date:</strong> November 2026</p>
+            <p>PopNDodge ("the Game") values user privacy. This Privacy Policy outlines how your information is handled when using our application on Android (Google Play) and iOS (Apple App Store).</p>
+
+            <h2>1. Information Collection</h2>
+            <p>PopNDodge does <strong>NOT</strong> directly collect or store personally identifiable information (PII) such as names, email addresses, phone numbers, or precise location data.</p>
+
+            <h2>2. Local Data Storage &amp; Data Deletion</h2>
+            <p>The Game uses your device's local storage (Shared Preferences / NSUserDefaults) to maintain your gameplay progress. Local data includes:</p>
+            <ul>
+                <li>Highest reached levels and level checkpoints</li>
+                <li>High scores, achievements, and game preferences (Sound, Language, Control Style, etc.)</li>
+                <li>Unlocked characters, upgrades, and temporary reward timestamps</li>
+            </ul>
+            <p><strong>How to Delete Your Data:</strong> You can permanently delete all local progress and your anonymous Global Leaderboard record at any time directly inside the app via <strong>Settings &gt; Delete Profile &amp; Data</strong>. Additionally, uninstalling the Application from your device permanently deletes all local data.</p>
+
+            <h2>3. Children's Privacy</h2>
+            <p>PopNDodge does not knowingly collect any personal information from children under the age of 13. If you are a parent or guardian and believe that your child has provided us with any personal data, please contact us immediately, and we will promptly delete such information from our records.</p>
+
+            <h2>4. Third-Party Services &amp; Ad Networks (Google AdMob, Unity LevelPlay &amp; Unity Ads)</h2>
+            <p>We incorporate <strong>Google AdMob (Google Mobile Ads SDK)</strong>, <strong>Unity LevelPlay (ironSource)</strong>, and <strong>Unity Ads</strong> to serve rewarded video ads (e.g., reviving, earning bonus coins, or unlocking temporary characters). These ad mediation and network partners may use cookies and device identifiers to collect and process pseudonymous information for personalized or non-personalized ad delivery, fraud prevention, and performance analytics, including:</p>
+            <ul>
+                <li>Advertising ID (Google Advertising ID - GAID on Android, and Apple IDFA on iOS subject to App Tracking Transparency permission)</li>
+                <li>IP address, approximate location (country/city), device model, and operating system specifications</li>
+                <li>Ad interaction statistics (impressions, clicks, and video completion events) and diagnostic data</li>
+            </ul>
+            <p>Users may opt out of personalized advertising or reset their Advertising ID at any time through their device settings (Android: <em>Settings &gt; Google &gt; Ads</em>; iOS: <em>Settings &gt; Privacy &amp; Security &gt; Tracking</em>).</p>
+            <p>To learn more about their respective privacy practices and how Google uses data from partner apps, please visit:</p>
+            <ul>
+                <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google &amp; Google AdMob Privacy Policy</a></li>
+                <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google Uses Information from Sites or Apps That Use Our Services</a></li>
+                <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Technologies &amp; LevelPlay (ironSource) Privacy Policy</a></li>
+            </ul>
+
+            <h2>5. Multiplayer &amp; Analytics Infrastructure (Firebase)</h2>
+            <p>To deliver real-time 2-player races (VS Mode), the Global Leaderboard, and maintain gameplay stability, we integrate <strong>Firebase Realtime Database</strong> and <strong>Google Analytics for Firebase</strong>. Technical information processed includes:</p>
+            <ul>
+                <li><strong>VS Mode Matchmaking &amp; Leaderboard Sync:</strong> Anonymous player UUIDs, display nicknames, temporary room IDs, and round victory states are transmitted. Users can delete their leaderboard data at any time from the in-app Settings menu.</li>
+                <li><strong>Performance &amp; Crash Analytics:</strong> Anonymous interaction records and diagnostic crash events to optimize application performance.</li>
+            </ul>
+            <p>To learn more about Firebase privacy practices, visit: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a></p>
+
+            <h2>6. Contact Us</h2>
+            <p>If you have any questions regarding this Privacy Policy or data deletion requests, feel free to contact us:</p>
+            <p>Email: <a href="mailto:popndodge@gmail.com">popndodge@gmail.com</a></p>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 PopNDodge. All rights reserved. | <a href="https://play.google.com/store/apps/details?id=com.eymenefe.popndodge" target="_blank" rel="noopener">Google Play</a> | <a href="/app-ads.txt" target="_blank">app-ads.txt</a></p>
+        </footer>
+    </div>
+
+    <!-- Dil Değiştirme Scripti -->
+    <script>
+        function switchLang(lang) {
+            document.querySelectorAll('.lang-content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+            
+            document.getElementById(lang === 'tr' ? 'lang-tr' : 'lang-en').classList.add('active');
+            
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                if ((lang === 'tr' && btn.innerText.includes('Türkçe')) || 
+                    (lang === 'en' && btn.innerText.includes('English'))) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
